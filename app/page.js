@@ -61,6 +61,22 @@ export default function PortfolioWebsite() {
   ];
 
   const projects = [
+      {
+    title: "Ledgerly",
+    category: "Personal Finance Management",
+    image: "/projects/ledgerly.png",
+    description:
+      "A personal finance application for tracking income and expenses, viewing monthly analytics, managing budgets and savings goals and attaching receipts. Includes Supabase authentication and PostgreSQL cloud storage.",
+    tech: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Supabase",
+      "PostgreSQL"
+    ],
+    github: "https://github.com/JobMunyoki/javascript-expense-tracker",
+    demo: "https://ledgerly-personal-finance.netlify.app"
+  },
     {
       title: "FraudGuard AI",
       category: "AI-Powered Banking Fraud Detection",
@@ -228,13 +244,55 @@ export default function PortfolioWebsite() {
 },
         
   ];
-  const experience = [
+  
+const experience = [
+  {
+    role: "Data Entry Clerk",
+    company: "Equity Bank (via Platinum Outsourcing Logistics)",
+    type: "Banking & Records Management | Oct – Dec 2026",
+    description:
+      "Entered and updated insurance records, reviewed documents for accuracy and completeness, scanned and organized electronic records and supported document filing and retrieval while maintaining confidentiality.",
+    tools: [
+      "Data Entry",
+      "Microsoft Excel",
+      "Document Scanning",
+      "Records Management",
+      "Office Administration"
+    ]
+  },
+  {
+    role: "ICT Department Support",
+    company: "PAC University",
+    type: "ICT Support | 2026",
+    description:
+      "Provided ICT support within the university environment, assisting with ERP and Learning Management System (LMS) operations and helping users resolve technical issues.",
+    tools: [
+      "ERP Systems",
+      "Learning Management Systems",
+      "Technical Support",
+      "Troubleshooting"
+    ]
+  },
+  {
+    role: "Web Developer",
+    company: "Gloib Group Limited",
+    type: "Web Development | Feb 2024 – Jul 2025",
+    description:
+      "Contributed to web development projects, supporting website implementation, functionality improvements, testing, and troubleshooting.",
+    tools: [
+      "Web Development",
+      "JavaScript",
+      "Frontend Development",
+      "Website Testing",
+      "Troubleshooting"
+    ]
+  },
   {
     role: "QuickBooks POS & IT Support",
     company: "Winner Distributors",
-    type: "IT Support & Business Systems",
+    type: "IT Support & Business Systems | 2020 – 2026",
     description:
-      "Provided technical support, QuickBooks Point of Sale maintenance, troubleshooting, backup and recovery, network support, and user assistance. Helped maintain business systems and ensure smooth daily operations.",
+      "Provided technical support, QuickBooks Point of Sale maintenance, troubleshooting, backup and recovery, network support, and assistance to system users.",
     tools: [
       "QuickBooks POS",
       "Windows",
@@ -244,6 +302,7 @@ export default function PortfolioWebsite() {
     ]
   }
 ];
+
 
   const strengths = [
     "Problem-solving and debugging",
